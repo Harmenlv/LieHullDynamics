@@ -1,5 +1,5 @@
 # LieHullDynamics
-## Intrinsic Geometry and Nonlinear Manifold Representation of Experimental Sailboat Hulls
+## Intrinsic Geometry and Nonlinear Manifold Representation of Experimental Hulls
 
 <p align="center">
   <img src="./Fig00_hull_schematic_fallback.png" width="900"/>
@@ -857,9 +857,9 @@ Software citation:
 @software{LieHullDynamics2026,
   title={
     LieHullDynamics: Intrinsic Geometry and Nonlinear Manifold
-    Representation of Experimental Sailboat Hulls
+    Representation of Experimental Hulls
   },
-  author={Harmenlv},
+  author={Du J, Harmenlv et al.},
   year={2026},
   url={https://github.com/yourname/LieHullDynamics}
 }

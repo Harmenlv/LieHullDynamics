@@ -843,28 +843,13 @@ corresponding research paper:
 ```bibtex
 @article{hull_intrinsic_geometry_2026,
   title={
-    Intrinsic Dimensionality and Nonlinear Manifold Structure
-    of Experimental Sailboat Hull Geometry
+    Intrinsic Dimensionality and Nonlinear Manifold Structure of Experimental Sailboat Hull Geometry
   },
-  author={Harmenlv},
+  author={Du J, et al.},
   year={2026}
+url={https://github.com/yourname/LieHullDynamics}
 }
 ```
-
-Software citation:
-
-```bibtex
-@software{LieHullDynamics2026,
-  title={
-    LieHullDynamics: Intrinsic Geometry and Nonlinear Manifold
-    Representation of Experimental Hulls
-  },
-  author={Du J, Harmenlv et al.},
-  year={2026},
-  url={https://github.com/yourname/LieHullDynamics}
-}
-```
-
 ---
 
 # License

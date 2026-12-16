@@ -843,11 +843,12 @@ corresponding research paper:
 ```bibtex
 @article{hull_intrinsic_geometry_2026,
   title={
-    Intrinsic Dimensionality and Nonlinear Manifold Structure of Experimental Sailboat Hull Geometry
+    Intrinsic Dimensionality and Nonlinear Manifold Structure of Experimental Hull Geometry
   },
   author={Du J, et al.},
-  year={2026}
-url={https://github.com/yourname/LieHullDynamics}
+  year={2026},
+  url={https://github.com/yourname/LieHullDynamics},
+  journal={CMES-Computer Modeling in Engineering \& Sciences}
 }
 ```
 ---
